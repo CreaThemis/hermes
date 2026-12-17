@@ -1,0 +1,87 @@
+# ========================================
+# JetBrains / CLion
+# ========================================
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ========================================
+# CMake
+# ========================================
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+CMakeUserPresets.json
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+Makefile
+
+# ========================================
+# Ninja
+# ========================================
+build.ninja
+rules.ninja
+.ninja_deps
+.ninja_log
+
+# ========================================
+# Compiled objects and libraries
+# ========================================
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+
+# ========================================
+# Executables and debug symbols
+# ========================================
+*.exe
+*.out
+*.elf
+*.pdb
+*.dSYM/
+ /hermes
+/hermes_command_test
+/hermes_apt_backend_test
+
+# ========================================
+# Test and coverage artifacts
+# ========================================
+*.gcda
+*.gcno
+*.gcov
+coverage/
+coverage.info
+
+# ========================================
+# Logs and temporary files
+# ========================================
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# ========================================
+# Environment and credentials
+# ========================================
+.env
+.env.*
+!.env.example
+
+# ========================================
+# OS-specific files
+# ========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
